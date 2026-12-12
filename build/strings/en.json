@@ -269,7 +269,7 @@
   "privacy": {
    "title": "Privacy Policy",
    "description": "How LiftSmart collects, uses and protects your data.",
-   "updated": "22 November 2026",
+   "updated": "12 December 2026",
    "intro": "<p>This policy explains what data the LiftSmart apps for iOS and Android (\"LiftSmart\", \"we\", \"us\") collects, why we collect it, and the choices you have. The short version: we collect what is needed to run your training, we do not sell your data, we do not show ads, and you can delete everything at any time from inside the app.</p>",
    "sections": [
     {
@@ -285,7 +285,7 @@
     {
      "id": "sharing",
      "title": "3. Who we share it with",
-     "html": "<p>We share data only with service providers that make the app work on our behalf: Google Firebase (sign-in, cloud data storage, crash reporting and Google Analytics), Mixpanel (usage analytics and screen recordings, stored in the European Union) and RevenueCat (subscription management). Apple or Google processes all payments, depending on where you subscribed, and if you sign in with Apple or Google, those providers handle the authentication. All data is transmitted and stored in encrypted form.</p><p>RevenueCat also passes subscription events (for example a started trial or a renewal) to Mixpanel, linked to your account identifier. This happens between their servers, so it continues even when <em>Share usage data</em> is turned off.</p><p>Google, Mixpanel and RevenueCat are US companies, so some data may be processed outside the European Union (Mixpanel keeps LiftSmart's data in the EU). These transfers are protected by the EU–US Data Privacy Framework or by the European Commission's Standard Contractual Clauses.</p><p>We do not sell or rent personal data, and we do not share it with advertisers or data brokers.</p>"
+     "html": "<p>We share data only with service providers that make the app and the website work on our behalf: Google Firebase (sign-in, cloud data storage, crash reporting and Google Analytics), Mixpanel (usage analytics and screen recordings, stored in the European Union) and RevenueCat (subscription management). Apple or Google processes all payments, depending on where you subscribed, and if you sign in with Apple or Google, those providers handle the authentication. All data is transmitted and stored in encrypted form.</p><p>RevenueCat also passes subscription events (for example a started trial or a renewal) to Mixpanel, linked to your account identifier. This happens between their servers, so it continues even when <em>Share usage data</em> is turned off.</p><p>Google, Mixpanel and RevenueCat are US companies, so some data may be processed outside the European Union (Mixpanel keeps LiftSmart's data in the EU). These transfers are protected by the EU–US Data Privacy Framework or by the European Commission's Standard Contractual Clauses.</p><p>We do not sell or rent personal data, and we do not share it with advertisers or data brokers.</p>"
     },
     {
      "id": "analytics",
@@ -293,28 +293,33 @@
      "html": "<p>We use Google Analytics and Mixpanel to understand how LiftSmart is used — for example which screens are opened, whether onboarding is finished, which exercises are swapped, and whether workouts are completed or left unfinished. The data contains no workout names, notes or other text you type.</p><ul><li><strong>Mixpanel</strong> links events to your account identifier (never your name or email) so we can understand how the app works for one person over time. Your analytics profile there also holds your onboarding answers (goal, experience, training preference and where you heard about us), your gender if you gave it, your subscription status and how many workouts you have completed. Mixpanel also records an approximate location (country, region and city) from your internet address, and stores all of this in the European Union.</li><li><strong>Google Analytics</strong> uses a random app-instance identifier instead of your account identifier, and keeps its data for a limited period (at most 14 months).</li></ul><h3>Screen recordings</h3><p>To see where the app is confusing, Mixpanel records what happens on screen while you use LiftSmart. All text, photos, images and text fields are blacked out on your phone before anything leaves it, so a recording shows the layout of the screens and where you tap — not what you wrote or who you are. Recordings start only after you continue past the notice when you first open the app, are uploaded only on Wi-Fi, and are kept for 30 days. Screens recorded while sharing was on may still be uploaded after you turn it off.</p><h3>Your choice</h3><p>You can turn usage analytics and screen recordings off at any time in <em>Settings → Share usage data</em>. Turning it off stops the collection and deletes your Mixpanel profile; events already sent are kept (in Mixpanel until you delete your account, in Google Analytics until they expire). A record of an account deletion is still sent when sharing is off (see <a href=\"#retention\">Retention and deletion</a>). We do not use the advertising identifier (IDFA on iOS, advertising ID on Android), do not use analytics for advertising, and do not track you across other companies' apps or websites.</p>"
     },
     {
+     "id": "website",
+     "title": "5. The LiftSmart website",
+     "html": "<p>On the LiftSmart website you can sign in with the same Apple or Google sign-in you use in the app and view your training history, personal records and ranks.</p><ul><li>The website only shows your data. Nothing can be added, changed or deleted there; that stays in the app.</li><li>You stay signed in on that browser until you sign out.</li><li>The website has no advertising and no usage analytics, and it sets no tracking cookies.</li><li>As with any website, our hosting provider processes technical data such as your internet address to deliver the pages and keep them secure. It is kept for a limited time, and we do not link it to your account.</li></ul>"
+    },
+    {
      "id": "retention",
-     "title": "5. Retention and deletion",
+     "title": "6. Retention and deletion",
      "html": "<ul><li>Your data is kept for as long as your account exists.</li><li><strong>Deleting your account</strong> removes your profile and all training data from our servers, revokes the Sign in with Apple token where applicable, and deletes the authentication record. You can do this in the app under <em>Profile → Delete account</em> — see the <a href=\"DeleteInstructions.html\">step-by-step instructions</a>.</li><li>Your profile photo is deleted from our servers when you remove or replace it in the app, and when you delete your account.</li><li>Abandoned guest accounts are cleaned up, including their data.</li><li>Crash reports are kept for up to 90 days. Feedback emails are kept only as long as needed to handle your request.</li><li>Deleting your account also asks Mixpanel to delete your usage data; this can take up to 30 days. Screen recordings are deleted automatically after 30 days. Google Analytics data is not linked to your account, so it is not deleted with it and expires on its own (after at most 14 months). If you keep an Apple subscription running after deleting your account, RevenueCat may still pass its renewal or cancellation events to Mixpanel.</li><li><strong>A record of the deletion.</strong> When an account is deleted, including a guest account we clean up, our server sends Mixpanel a record of it: the type of account, how many days it existed, how it was deleted, when, and the reason if you chose one. The record does not contain your account identifier, name or email, so it is not deleted with your usage data; Mixpanel keeps it for up to 2 years. Because few accounts are deleted, it could in rare cases still be traced to a person, so we treat it as personal data. We send it even if <em>Share usage data</em> is off, based on our legitimate interest in understanding why people leave. While the deletion runs, your answer is stored with your account identifier; that copy is removed once the deletion has finished.</li></ul>"
     },
     {
      "id": "rights",
-     "title": "6. Your rights",
+     "title": "7. Your rights",
      "html": "<p>If you are in the European Union, the wider European Economic Area or the UK, the GDPR gives you these rights over your personal data:</p><ul><li><strong>Access</strong> — ask what we hold about you and get a copy.</li><li><strong>Correction</strong> — have wrong data fixed.</li><li><strong>Deletion</strong> — delete your account and data yourself in the app (<em>Profile → Delete account</em>), or ask us.</li><li><strong>Portability</strong> — receive the data you gave us in a machine-readable format.</li><li><strong>Objection and restriction</strong> — object to processing based on our legitimate interest, or ask us to limit it.</li><li><strong>Withdrawing consent</strong> — turn usage analytics and screen recordings off at any time in <em>Settings → Share usage data</em>. This does not affect what was collected before.</li></ul><p>To use any of these rights, <a href=\"#contact\">contact us</a>; we reply within one month. You can also complain to a data protection authority: in Lithuania, where LiftSmart is based, the State Data Protection Inspectorate (<a href=\"https://vdai.lrv.lt\" target=\"_blank\" rel=\"noopener\">vdai.lrv.lt</a>), or the authority in the country where you live. Wherever you live, if local law gives you similar rights, we will help with those too.</p>"
     },
     {
      "id": "children",
-     "title": "7. Children",
+     "title": "8. Children",
      "html": "<p>LiftSmart is not directed at children under 16, and we do not knowingly collect personal data from them. If you believe a child has provided us personal data, contact us and we will delete it.</p>"
     },
     {
      "id": "changes",
-     "title": "8. Changes to this policy",
+     "title": "9. Changes to this policy",
      "html": "<p>If we change this policy in a meaningful way we will update the date above and, for significant changes, point it out in the app. Continued use of the app after a change means you accept the updated policy.</p>"
     },
     {
      "id": "contact",
-     "title": "9. Contact",
+     "title": "10. Contact",
      "html": "<p>LiftSmart, based in Lithuania, is responsible for your personal data (the data controller). For any privacy question or request, email <a href=\"mailto:{{EMAIL}}\">{{EMAIL}}</a>.</p>"
     }
    ]

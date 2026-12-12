@@ -269,7 +269,7 @@
   "privacy": {
    "title": "Privatumo politika",
    "description": "Kaip LiftSmart renka, naudoja ir saugo tavo duomenis.",
-   "updated": "2026 m. lapkričio 22 d.",
+   "updated": "2026 m. gruodžio 12 d.",
    "intro": "<p>Ši politika paaiškina, kokius duomenis renka LiftSmart programėlės iOS ir Android įrenginiams („LiftSmart“, „mes“), kodėl juos renkame ir kokias galimybes turi tu. Trumpai: renkame tai, ko reikia tavo treniruotėms, neparduodame tavo duomenų, nerodome reklamų, ir gali viską bet kada ištrinti pačioje programėlėje.</p>",
    "sections": [
     {
@@ -285,7 +285,7 @@
     {
      "id": "sharing",
      "title": "3. Kam juos perduodame",
-     "html": "<p>Duomenis perduodame tik paslaugų teikėjams, kurie mūsų vardu užtikrina programėlės veikimą: Google Firebase (prisijungimas, duomenų saugykla debesyje, strigčių ataskaitos ir Google Analytics), Mixpanel (naudojimo analitika ir ekrano įrašai, saugomi Europos Sąjungoje) ir RevenueCat (prenumeratų tvarkymas). Visus mokėjimus apdoroja Apple arba Google, priklausomai nuo to, kur užsiprenumeravai, o jei prisijungi per Apple ar Google, tapatybę patvirtina šie teikėjai. Visi duomenys perduodami ir saugomi šifruoti.</p><p>RevenueCat taip pat perduoda Mixpanel prenumeratos įvykius (pavyzdžiui, pradėtą bandomąjį laikotarpį ar pratęsimą), susietus su tavo paskyros identifikatoriumi. Tai vyksta tarp jų serverių, todėl tęsiasi net išjungus <em>Dalintis naudojimo duomenimis</em>.</p><p>Google, Mixpanel ir RevenueCat yra JAV bendrovės, todėl dalis duomenų gali būti tvarkoma už Europos Sąjungos ribų (Mixpanel LiftSmart duomenis saugo ES). Šie perdavimai apsaugoti ES ir JAV duomenų privatumo sistema arba Europos Komisijos standartinėmis sutarčių sąlygomis.</p><p>Neparduodame ir nenuomojame asmens duomenų ir neperduodame jų reklamuotojams ar duomenų brokeriams.</p>"
+     "html": "<p>Duomenis perduodame tik paslaugų teikėjams, kurie mūsų vardu užtikrina programėlės ir svetainės veikimą: Google Firebase (prisijungimas, duomenų saugykla debesyje, strigčių ataskaitos ir Google Analytics), Mixpanel (naudojimo analitika ir ekrano įrašai, saugomi Europos Sąjungoje) ir RevenueCat (prenumeratų tvarkymas). Visus mokėjimus apdoroja Apple arba Google, priklausomai nuo to, kur užsiprenumeravai, o jei prisijungi per Apple ar Google, tapatybę patvirtina šie teikėjai. Visi duomenys perduodami ir saugomi šifruoti.</p><p>RevenueCat taip pat perduoda Mixpanel prenumeratos įvykius (pavyzdžiui, pradėtą bandomąjį laikotarpį ar pratęsimą), susietus su tavo paskyros identifikatoriumi. Tai vyksta tarp jų serverių, todėl tęsiasi net išjungus <em>Dalintis naudojimo duomenimis</em>.</p><p>Google, Mixpanel ir RevenueCat yra JAV bendrovės, todėl dalis duomenų gali būti tvarkoma už Europos Sąjungos ribų (Mixpanel LiftSmart duomenis saugo ES). Šie perdavimai apsaugoti ES ir JAV duomenų privatumo sistema arba Europos Komisijos standartinėmis sutarčių sąlygomis.</p><p>Neparduodame ir nenuomojame asmens duomenų ir neperduodame jų reklamuotojams ar duomenų brokeriams.</p>"
     },
     {
      "id": "analytics",
@@ -293,28 +293,33 @@
      "html": "<p>Naudojame Google Analytics ir Mixpanel, kad suprastume, kaip naudojama LiftSmart: pavyzdžiui, kurie ekranai atidaromi, ar baigiamas pradinis klausimynas, kurie pratimai keičiami ir ar treniruotės baigiamos, ar paliekamos nebaigtos. Duomenyse nėra treniruočių pavadinimų, pastabų ar kito tavo įvesto teksto.</p><ul><li><strong>Mixpanel</strong> susieja įvykius su tavo paskyros identifikatoriumi (niekada su vardu ar el. paštu), kad suprastume, kaip programėlė veikia vienam žmogui per laiką. Tavo analitikos profilyje ten taip pat saugomi pradinio klausimyno atsakymai (tikslas, patirtis, treniruočių pasirinkimas ir iš kur apie mus sužinojai), lytis, jei ją nurodei, prenumeratos būsena ir kiek treniruočių baigta. Mixpanel taip pat pagal interneto adresą nustato apytikslę vietą (šalį, regioną ir miestą) ir visa tai saugo Europos Sąjungoje.</li><li><strong>Google Analytics</strong> vietoj paskyros identifikatoriaus naudoja atsitiktinį programėlės egzemplioriaus identifikatorių, o duomenis saugo ribotą laiką (ne ilgiau kaip 14 mėnesių).</li></ul><h3>Ekrano įrašai</h3><p>Kad matytume, kur programėlė painioja, Mixpanel įrašo, kas vyksta ekrane, kol naudojiesi LiftSmart. Visi tekstai, nuotraukos, paveikslėliai ir teksto laukai užtamsinami tavo telefone, kol dar niekas nepalieka įrenginio, todėl įraše matyti ekranų išdėstymas ir kur paliečiai, o ne ką parašei ar kas esi. Įrašai prasideda tik tau tęsiant po pranešimo pirmą kartą atidarius programėlę, įkeliami tik per „Wi-Fi“ ir saugomi 30 dienų. Ekranai, įrašyti kol dalijimasis buvo įjungtas, gali būti įkelti ir jį išjungus.</p><h3>Tavo pasirinkimas</h3><p>Naudojimo analitiką ir ekrano įrašus gali bet kada išjungti <em>Nustatymai → Dalintis naudojimo duomenimis</em>. Išjungus rinkimas sustabdomas, o tavo Mixpanel profilis ištrinamas; jau išsiųsti įvykiai lieka (Mixpanel – kol ištrinsi paskyrą, Google Analytics – kol baigsis jų saugojimo laikas). Įrašas apie paskyros ištrynimą siunčiamas ir išjungus dalijimąsi (žr. <a href=\"#retention\">Saugojimas ir ištrynimas</a>). Nenaudojame reklamos identifikatoriaus (iOS IDFA, Android reklamos ID), nenaudojame analitikos reklamai ir nesekame tavęs kitų bendrovių programėlėse ar svetainėse.</p>"
     },
     {
+     "id": "website",
+     "title": "5. LiftSmart svetainė",
+     "html": "<p>LiftSmart svetainėje gali prisijungti tuo pačiu Apple arba Google prisijungimu, kurį naudoji programėlėje, ir peržiūrėti savo treniruočių istoriją, asmeninius rekordus ir rangus.</p><ul><li>Svetainė tavo duomenis tik rodo. Joje nieko negalima pridėti, pakeisti ar ištrinti – tai daroma programėlėje.</li><li>Toje naršyklėje prisijungimas išlieka, kol atsijungi.</li><li>Svetainėje nėra reklamos ir naudojimo analitikos, ji nenaudoja sekimo slapukų.</li><li>Kaip ir kiekvienoje svetainėje, mūsų prieglobos paslaugų teikėjas tvarko techninius duomenis, pavyzdžiui, tavo IP adresą, kad pateiktų puslapius ir užtikrintų jų saugumą. Jie saugomi ribotą laiką, ir mes jų nesiejame su tavo paskyra.</li></ul>"
+    },
+    {
      "id": "retention",
-     "title": "5. Saugojimas ir ištrynimas",
+     "title": "6. Saugojimas ir ištrynimas",
      "html": "<ul><li>Tavo duomenys saugomi tol, kol egzistuoja tavo paskyra.</li><li><strong>Ištrynus paskyrą</strong> iš mūsų serverių pašalinamas profilis ir visi treniruočių duomenys, atitinkamais atvejais atšaukiamas Sign in with Apple raktas ir ištrinamas tapatybės patvirtinimo įrašas. Tai padaryti gali programėlės skiltyje <em>Profilis → Ištrinti paskyrą</em>: žr. <a href=\"DeleteInstructions.html\">žingsnis po žingsnio instrukcijas</a>.</li><li>Profilio nuotrauka ištrinama iš mūsų serverių, kai ją pašalini ar pakeiti programėlėje ir kai ištrini paskyrą.</li><li>Apleistos svečių paskyros išvalomos kartu su jų duomenimis.</li><li>Strigčių ataskaitos saugomos iki 90 dienų. Atsiliepimų el. laiškai saugomi tik tiek, kiek reikia tavo prašymui išspręsti.</li><li>Ištrynus paskyrą, taip pat paprašome Mixpanel ištrinti tavo naudojimo duomenis; tai gali užtrukti iki 30 dienų. Ekrano įrašai automatiškai ištrinami po 30 dienų. Google Analytics duomenys nesusieti su tavo paskyra, todėl kartu su ja neištrinami ir pasibaigus saugojimo laikui išnyksta patys (ne vėliau kaip po 14 mėnesių). Jei ištrynus paskyrą Apple prenumerata liks aktyvi, RevenueCat gali ir toliau perduoti Mixpanel jos pratęsimo ar atšaukimo įvykius.</li><li><strong>Įrašas apie ištrynimą.</strong> Kai paskyra ištrinama, įskaitant mūsų išvalomas svečio paskyras, mūsų serveris siunčia Mixpanel įrašą apie tai: paskyros tipą, kiek dienų ji egzistavo, kaip ir kada buvo ištrinta bei priežastį, jei ją pasirinkai. Įraše nėra tavo paskyros identifikatoriaus, vardo ar el. pašto, todėl jis neištrinamas kartu su naudojimo duomenimis; Mixpanel jį saugo iki 2 metų. Kadangi ištrinama nedaug paskyrų, retais atvejais jį vis tiek būtų galima susieti su asmeniu, todėl laikome jį asmens duomenimis. Siunčiame jį ir tada, kai <em>Dalintis naudojimo duomenimis</em> išjungta, remdamiesi teisėtu interesu suprasti, kodėl žmonės išeina. Kol vyksta trynimas, atsakymas saugomas su tavo paskyros identifikatoriumi; ši kopija pašalinama, kai trynimas baigiamas.</li></ul>"
     },
     {
      "id": "rights",
-     "title": "6. Tavo teisės",
+     "title": "7. Tavo teisės",
      "html": "<p>Jei esi Europos Sąjungoje, kitoje Europos ekonominės erdvės šalyje ar Jungtinėje Karalystėje, BDAR suteikia tau šias teises į asmens duomenis:</p><ul><li><strong>Susipažinti</strong> – sužinoti, ką apie tave saugome, ir gauti kopiją.</li><li><strong>Ištaisyti</strong> – pataisyti neteisingus duomenis.</li><li><strong>Ištrinti</strong> – pačiam ištrinti paskyrą ir duomenis programėlėje (<em>Profilis → Ištrinti paskyrą</em>) arba paprašyti mūsų.</li><li><strong>Perkeliamumas</strong> – gauti mums pateiktus duomenis kompiuterio skaitomu formatu.</li><li><strong>Nesutikti ir apriboti</strong> – nesutikti su tvarkymu, grindžiamu mūsų teisėtu interesu, arba prašyti jį apriboti.</li><li><strong>Atšaukti sutikimą</strong> – bet kada išjungti naudojimo analitiką ir ekrano įrašus <em>Nustatymai → Dalintis naudojimo duomenimis</em>. Tai neturi įtakos tam, kas buvo surinkta anksčiau.</li></ul><p>Norėdamas pasinaudoti šiomis teisėmis, <a href=\"#contact\">susisiek su mumis</a>; atsakome per mėnesį. Taip pat gali pateikti skundą duomenų apsaugos institucijai: Lietuvoje, kur įsikūrusi LiftSmart, – Valstybinei duomenų apsaugos inspekcijai (<a href=\"https://vdai.lrv.lt\" target=\"_blank\" rel=\"noopener\">vdai.lrv.lt</a>), arba savo gyvenamosios šalies institucijai. Jei tavo gyvenamosios vietos įstatymai suteikia panašių teisių, padėsime ir su jomis.</p>"
     },
     {
      "id": "children",
-     "title": "7. Vaikai",
+     "title": "8. Vaikai",
      "html": "<p>LiftSmart nėra skirta jaunesniems nei 16 metų vaikams, ir sąmoningai nerenkame jų asmens duomenų. Jei manai, kad vaikas mums pateikė asmens duomenų, susisiek su mumis ir juos ištrinsime.</p>"
     },
     {
      "id": "changes",
-     "title": "8. Šios politikos pakeitimai",
+     "title": "9. Šios politikos pakeitimai",
      "html": "<p>Jei šią politiką reikšmingai pakeisime, atnaujinsime aukščiau nurodytą datą, o apie svarbius pakeitimus pranešime programėlėje. Toliau naudojantis programėle po pakeitimo laikoma, kad sutinki su atnaujinta politika.</p>"
     },
     {
      "id": "contact",
-     "title": "9. Kontaktai",
+     "title": "10. Kontaktai",
      "html": "<p>Už tavo asmens duomenis atsakinga Lietuvoje įsikūrusi LiftSmart (duomenų valdytoja). Dėl bet kokio privatumo klausimo ar prašymo rašyk adresu <a href=\"mailto:{{EMAIL}}\">{{EMAIL}}</a>.</p>"
     }
    ]

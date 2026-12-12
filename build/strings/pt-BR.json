@@ -269,7 +269,7 @@
   "privacy": {
    "title": "Política de Privacidade",
    "description": "Como o LiftSmart coleta, usa e protege seus dados.",
-   "updated": "22 de novembro de 2026",
+   "updated": "12 de dezembro de 2026",
    "intro": "<p>Esta política explica quais dados os apps LiftSmart para iOS e Android (\"LiftSmart\", \"nós\") coletam, por que os coletamos e quais são as suas opções. Em resumo: coletamos o necessário para rodar o seu treino, não vendemos seus dados, não mostramos anúncios e você pode excluir tudo a qualquer momento de dentro do app.</p>",
    "sections": [
     {
@@ -285,7 +285,7 @@
     {
      "id": "sharing",
      "title": "3. Com quem compartilhamos",
-     "html": "<p>Compartilhamos dados apenas com prestadores de serviço que fazem o app funcionar em nosso nome: Google Firebase (login, armazenamento de dados na nuvem, relatórios de falhas e Google Analytics), Mixpanel (análises de uso e gravações de tela, armazenadas na União Europeia) e RevenueCat (gestão de assinaturas). A Apple ou o Google processa todos os pagamentos, conforme onde você assinou, e, se você entrar com Apple ou Google, esses provedores cuidam da autenticação. Todos os dados são transmitidos e armazenados de forma criptografada.</p><p>A RevenueCat também envia ao Mixpanel eventos de assinatura (por exemplo, um teste iniciado ou uma renovação), vinculados ao identificador da sua conta. Isso acontece entre os servidores deles, então continua mesmo com <em>Compartilhar dados de uso</em> desativado.</p><p>Google, Mixpanel e RevenueCat são empresas dos EUA, então alguns dados podem ser tratados fora da União Europeia (o Mixpanel guarda os dados do LiftSmart na UE). Essas transferências são protegidas pelo Quadro de Privacidade de Dados UE-EUA ou pelas cláusulas contratuais-padrão da Comissão Europeia.</p><p>Não vendemos nem alugamos dados pessoais, e não os compartilhamos com anunciantes ou corretores de dados.</p>"
+     "html": "<p>Compartilhamos dados apenas com prestadores de serviço que fazem o app e o site funcionarem em nosso nome: Google Firebase (login, armazenamento de dados na nuvem, relatórios de falhas e Google Analytics), Mixpanel (análises de uso e gravações de tela, armazenadas na União Europeia) e RevenueCat (gestão de assinaturas). A Apple ou o Google processa todos os pagamentos, conforme onde você assinou, e, se você entrar com Apple ou Google, esses provedores cuidam da autenticação. Todos os dados são transmitidos e armazenados de forma criptografada.</p><p>A RevenueCat também envia ao Mixpanel eventos de assinatura (por exemplo, um teste iniciado ou uma renovação), vinculados ao identificador da sua conta. Isso acontece entre os servidores deles, então continua mesmo com <em>Compartilhar dados de uso</em> desativado.</p><p>Google, Mixpanel e RevenueCat são empresas dos EUA, então alguns dados podem ser tratados fora da União Europeia (o Mixpanel guarda os dados do LiftSmart na UE). Essas transferências são protegidas pelo Quadro de Privacidade de Dados UE-EUA ou pelas cláusulas contratuais-padrão da Comissão Europeia.</p><p>Não vendemos nem alugamos dados pessoais, e não os compartilhamos com anunciantes ou corretores de dados.</p>"
     },
     {
      "id": "analytics",
@@ -293,28 +293,33 @@
      "html": "<p>Usamos o Google Analytics e o Mixpanel para entender como o LiftSmart é usado — por exemplo, quais telas são abertas, se o onboarding é concluído, quais exercícios são trocados e se os treinos são concluídos ou deixados pela metade. Os dados não contêm nomes de treinos, notas nem outro texto que você digite.</p><ul><li>O <strong>Mixpanel</strong> vincula os eventos ao identificador da sua conta (nunca ao seu nome ou e-mail) para entendermos como o app funciona para uma pessoa ao longo do tempo. Seu perfil de análises lá também guarda suas respostas do onboarding (objetivo, experiência, preferência de treino e como você nos conheceu), seu gênero se você o informou, o status da sua assinatura e quantos treinos você concluiu. O Mixpanel também registra uma localização aproximada (país, região e cidade) a partir do seu endereço de internet e armazena tudo isso na União Europeia.</li><li>O <strong>Google Analytics</strong> usa um identificador aleatório da instância do app em vez do identificador da sua conta e guarda seus dados por um período limitado (no máximo 14 meses).</li></ul><h3>Gravações de tela</h3><p>Para ver onde o app confunde, o Mixpanel grava o que acontece na tela enquanto você usa o LiftSmart. Todos os textos, fotos, imagens e campos de texto são cobertos no seu celular antes que qualquer coisa saia dele, então uma gravação mostra o layout das telas e onde você toca — não o que você escreveu nem quem você é. As gravações só começam depois que você continua após o aviso ao abrir o app pela primeira vez, são enviadas apenas pelo Wi-Fi e ficam guardadas por 30 dias. Telas gravadas enquanto o compartilhamento estava ativado ainda podem ser enviadas depois que você o desativar.</p><h3>Sua escolha</h3><p>Você pode desativar as análises de uso e as gravações de tela a qualquer momento em <em>Configurações → Compartilhar dados de uso</em>. Desativar interrompe a coleta e exclui seu perfil no Mixpanel; os eventos já enviados são mantidos (no Mixpanel até você excluir sua conta, no Google Analytics até expirarem). O registro da exclusão de uma conta é enviado mesmo com o compartilhamento desativado (veja <a href=\"#retention\">Retenção e exclusão</a>). Não usamos o identificador de publicidade (IDFA no iOS, ID de publicidade no Android), não usamos análises para publicidade e não rastreamos você em apps ou sites de outras empresas.</p>"
     },
     {
+     "id": "website",
+     "title": "5. O site do LiftSmart",
+     "html": "<p>No site do LiftSmart você pode entrar com o mesmo login da Apple ou do Google que usa no app e ver seu histórico de treinos, seus recordes pessoais e seus ranks.</p><ul><li>O site apenas mostra seus dados. Nada pode ser adicionado, alterado ou excluído por lá; isso continua no app.</li><li>Seu login continua ativo naquele navegador até você sair.</li><li>O site não tem publicidade nem análises de uso e não usa cookies de rastreamento.</li><li>Como em qualquer site, nosso provedor de hospedagem processa dados técnicos, como seu endereço IP, para entregar as páginas e mantê-las seguras. Eles são mantidos por tempo limitado e não os vinculamos à sua conta.</li></ul>"
+    },
+    {
      "id": "retention",
-     "title": "5. Retenção e exclusão",
+     "title": "6. Retenção e exclusão",
      "html": "<ul><li>Seus dados são mantidos enquanto sua conta existir.</li><li><strong>Excluir sua conta</strong> remove seu perfil e todos os dados de treino dos nossos servidores, revoga o token de Iniciar sessão com a Apple quando aplicável e exclui o registro de autenticação. Você pode fazer isso no app em <em>Perfil → Excluir conta</em> — veja as <a href=\"DeleteInstructions.html\">instruções passo a passo</a>.</li><li>Sua foto do perfil é excluída dos nossos servidores quando você a remove ou substitui no app e quando você exclui sua conta.</li><li>Contas de convidado abandonadas são limpas, incluindo seus dados.</li><li>Relatórios de falhas são mantidos por até 90 dias. E-mails de feedback são mantidos apenas pelo tempo necessário para atender à sua solicitação.</li><li>Ao excluir sua conta, também pedimos ao Mixpanel que exclua seus dados de uso; isso pode levar até 30 dias. As gravações de tela são excluídas automaticamente após 30 dias. Os dados do Google Analytics não estão vinculados à sua conta, então não são excluídos com ela e expiram sozinhos (em no máximo 14 meses). Se você mantiver uma assinatura da Apple ativa depois de excluir sua conta, a RevenueCat ainda pode enviar ao Mixpanel os eventos de renovação ou cancelamento dela.</li><li><strong>Registro da exclusão.</strong> Quando uma conta é excluída, inclusive contas de convidado que limpamos, nosso servidor envia ao Mixpanel um registro: o tipo de conta, por quantos dias ela existiu, como e quando foi excluída e o motivo, se você escolheu um. O registro não contém o identificador da sua conta, seu nome nem seu e-mail, por isso não é excluído com seus dados de uso; o Mixpanel o mantém por até 2 anos. Como poucas contas são excluídas, em casos raros ele ainda poderia ser associado a uma pessoa, então o tratamos como dado pessoal. Nós o enviamos mesmo com <em>Compartilhar dados de uso</em> desativado, com base no nosso legítimo interesse em entender por que as pessoas saem. Durante a exclusão, sua resposta fica armazenada com o identificador da sua conta; essa cópia é removida quando a exclusão termina.</li></ul>"
     },
     {
      "id": "rights",
-     "title": "6. Seus direitos",
+     "title": "7. Seus direitos",
      "html": "<p>Se você está na União Europeia, no restante do Espaço Econômico Europeu ou no Reino Unido, o GDPR lhe dá estes direitos sobre seus dados pessoais:</p><ul><li><strong>Acesso</strong> — saber o que temos sobre você e receber uma cópia.</li><li><strong>Correção</strong> — corrigir dados errados.</li><li><strong>Exclusão</strong> — excluir sua conta e seus dados você mesmo no app (<em>Perfil → Excluir conta</em>) ou nos pedir.</li><li><strong>Portabilidade</strong> — receber os dados que você nos forneceu em um formato legível por máquina.</li><li><strong>Oposição e limitação</strong> — opor-se ao tratamento baseado no nosso interesse legítimo ou pedir que o limitemos.</li><li><strong>Retirar o consentimento</strong> — desativar as análises de uso e as gravações de tela a qualquer momento em <em>Configurações → Compartilhar dados de uso</em>. Isso não afeta o que foi coletado antes.</li></ul><p>Para exercer qualquer um desses direitos, <a href=\"#contact\">fale conosco</a>; respondemos em até um mês. Você também pode reclamar a uma autoridade de proteção de dados: na Lituânia, onde o LiftSmart tem sede, a Inspetoria Estatal de Proteção de Dados (Valstybinė duomenų apsaugos inspekcija, <a href=\"https://vdai.lrv.lt\" target=\"_blank\" rel=\"noopener\">vdai.lrv.lt</a>), ou a autoridade do país onde você mora. Se a lei do lugar onde você mora lhe der direitos semelhantes, também ajudaremos com eles.</p>"
     },
     {
      "id": "children",
-     "title": "7. Crianças",
+     "title": "8. Crianças",
      "html": "<p>O LiftSmart não é destinado a menores de 16 anos, e não coletamos intencionalmente dados pessoais deles. Se você acredita que uma criança nos forneceu dados pessoais, entre em contato e os excluiremos.</p>"
     },
     {
      "id": "changes",
-     "title": "8. Alterações nesta política",
+     "title": "9. Alterações nesta política",
      "html": "<p>Se alterarmos esta política de forma relevante, atualizaremos a data acima e, em alterações significativas, avisaremos no app. Continuar usando o app após uma alteração significa que você aceita a política atualizada.</p>"
     },
     {
      "id": "contact",
-     "title": "9. Contato",
+     "title": "10. Contato",
      "html": "<p>O LiftSmart, com sede na Lituânia, é responsável pelos seus dados pessoais (controlador). Para qualquer pergunta ou solicitação sobre privacidade, escreva para <a href=\"mailto:{{EMAIL}}\">{{EMAIL}}</a>.</p>"
     }
    ]
